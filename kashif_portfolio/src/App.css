@@ -2,31 +2,38 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: sans-serif;
+  font-family: 'Segoe UI', sans-serif;
 }
 
 body {
   background: #0f172a;
-  color: #fff;
+  color: #e2e8f0;
+}
+
+/* App wrapper */
+.app {
+  width: 100%;
 }
 
 /* Navbar */
 .navbar {
   display: flex;
   justify-content: space-between;
-  padding: 20px 50px;
+  padding: 20px 60px;
   background: #020617;
-}
-
-.navbar ul {
-  display: flex;
-  list-style: none;
-  gap: 20px;
+  position: sticky;
+  top: 0;
 }
 
 .navbar a {
+  color: #e2e8f0;
+  margin-left: 20px;
   text-decoration: none;
-  color: white;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
 }
 
 /* Hero */
@@ -36,60 +43,85 @@ body {
 }
 
 .hero h1 {
-  font-size: 40px;
+  font-size: 42px;
+  margin-bottom: 10px;
 }
 
-.hero button {
-  margin-top: 20px;
+.hero h3 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  color: #94a3b8;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 25px;
+}
+
+.btn {
   padding: 10px 20px;
+  margin: 10px;
   background: #38bdf8;
-  border: none;
-  cursor: pointer;
+  color: black;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
-/* Skills */
-.skills {
-  padding: 60px 20px;
+.btn.outline {
+  background: transparent;
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+}
+
+/* Sections */
+.section {
+  padding: 70px 20px;
   text-align: center;
 }
 
-.skill-box {
-  margin-top: 20px;
+.section h2 {
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* Skills grid */
+.grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
   justify-content: center;
+  gap: 15px;
 }
 
-.skill-box span {
+.grid span {
   background: #1e293b;
   padding: 10px 15px;
-  border-radius: 5px;
+  border-radius: 8px;
 }
 
-/* Projects */
-.projects {
-  padding: 60px 20px;
-  text-align: center;
-}
-
-.project-card {
+/* Project cards */
+.card {
   background: #1e293b;
   padding: 20px;
-  margin: 10px auto;
-  width: 250px;
+  margin: 15px auto;
+  width: 280px;
   border-radius: 10px;
+  transition: 0.3s;
 }
 
-/* Contact */
-.contact {
-  padding: 60px 20px;
-  text-align: center;
+.card:hover {
+  transform: scale(1.05);
 }
 
 /* Footer */
 footer {
-  padding: 20px;
   text-align: center;
+  padding: 20px;
   background: #020617;
+  margin-top: 50px;
 }

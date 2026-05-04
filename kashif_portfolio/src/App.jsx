@@ -2,33 +2,37 @@ import "./App.css";
 
 function App() {
   return (
-    <div className="container">
+    <div className="app">
+
       {/* Navbar */}
-      <nav className="navbar">
-        <h2>Kashif Akram</h2>
-        <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+      <header className="navbar">
+        <h2 className="logo">Kashif Akram</h2>
+        <nav>
+          <a href="#home">Home</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
 
       {/* Hero Section */}
       <section id="home" className="hero">
         <h1>Hi, I'm Kashif Akram 👋</h1>
-        <p>Software Engineer | React Developer</p>
+        <h3>Software Engineer | Full Stack Developer</h3>
         <p>
-          I build modern web applications using React, JavaScript,
-          MongoDB & PostgreSQL.
+          I build modern web applications using React, Node.js, MongoDB, and PostgreSQL.
         </p>
-        <button>Hire Me</button>
+
+        <div className="buttons">
+          <a href="#projects" className="btn">View Projects</a>
+          <a href="#contact" className="btn outline">Hire Me</a>
+        </div>
       </section>
 
       {/* Skills */}
-      <section id="skills" className="skills">
-        <h2>My Skills</h2>
-        <div className="skill-box">
+      <section id="skills" className="section">
+        <h2>Skills</h2>
+        <div className="grid">
           <span>HTML</span>
           <span>CSS</span>
           <span>JavaScript</span>
@@ -40,32 +44,31 @@ function App() {
       </section>
 
       {/* Projects */}
-      <section id="projects" className="projects">
+      <section id="projects" className="section">
         <h2>Projects</h2>
 
-        <div className="project-card">
+        <div className="card">
           <h3>Portfolio Website</h3>
-          <p>Personal portfolio built with React.</p>
+          <p>Modern React portfolio with clean UI.</p>
         </div>
 
-        <div className="project-card">
-          <h3>E-commerce App</h3>
-          <p>Full stack MERN project.</p>
+        <div className="card">
+          <h3>Full Stack App</h3>
+          <p>MERN stack CRUD application with authentication.</p>
         </div>
-
       </section>
 
       {/* Contact */}
-      <section id="contact" className="contact">
-        <h2>Contact Me</h2>
+      <section id="contact" className="section">
+        <h2>Contact</h2>
         <p>Email: m.kashif6833@gmail.com</p>
         <p>GitHub: github.com/kashifAkram0345</p>
       </section>
 
-      {/* Footer */}
       <footer>
-        <p>© 2026 Kashif Akram. All rights reserved.</p>
+        © 2026 Kashif Akram. All rights reserved.
       </footer>
+
     </div>
   );
 }
